@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-slate-950 text-slate-200 antialiased overflow-x-hidden;
+  }
+  
+  ::selection {
+    @apply bg-fuchsia-500/20 text-fuchsia-300;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-fuchsia-500 hover:bg-fuchsia-600 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-fuchsia-500/25;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border border-fuchsia-500 text-fuchsia-300 hover:bg-fuchsia-500/10 px-6 py-3 rounded-lg font-medium transition-all duration-300;
+  }
+  
+  .nav-link {
+    @apply text-slate-300 hover:text-fuchsia-300 transition-colors duration-300 relative;
+  }
+  
+  .nav-link::after {
+    @apply content-[''] absolute bottom-0 left-0 w-0 h-0.5 bg-fuchsia-300 transition-all duration-300;
+  }
+  
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold bg-gradient-to-r from-fuchsia-300 to-purple-300 bg-clip-text text-transparent;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-fuchsia-300 to-purple-300 bg-clip-text text-transparent;
+  }
+  
+  .gradient-text-2 {
+    @apply bg-gradient-to-r from-blue-300 to-cyan-300 bg-clip-text text-transparent;
+  }
+  
+  .neon-text {
+    @apply drop-shadow-[0_0_10px_rgba(168,85,247,0.5)];
+  }
+  
+  .input {
+    @apply bg-slate-900/50 border border-white/10 rounded-lg px-4 py-3 text-slate-200 placeholder-slate-400 focus:outline-none focus:border-fuchsia-500/50 focus:ring-1 focus:ring-fuchsia-500/50 transition-all duration-300;
+  }
+  
+  .link {
+    @apply text-fuchsia-300 hover:text-fuchsia-200 transition-colors duration-300;
+  }
+  
+  .project-card {
+    @apply bg-slate-900/50 border border-white/10 rounded-xl overflow-hidden hover:border-fuchsia-500/30 transition-all duration-300 transform hover:scale-105 hover:shadow-xl hover:shadow-fuchsia-500/10;
+  }
+  
+  .project-body {
+    @apply p-6;
+  }
+  
+  .project-tags {
+    @apply flex flex-wrap gap-2 mt-4;
+  }
+  
+  .project-tags span {
+    @apply bg-fuchsia-500/20 text-fuchsia-300 px-3 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .skill-card {
+    @apply bg-slate-900/50 border border-white/10 rounded-xl p-6 text-center hover:border-fuchsia-500/30 transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .skill-card i {
+    @apply text-3xl text-fuchsia-300 mb-4;
+  }
+  
+  .floating-card {
+    @apply relative animate-float;
+  }
+  
+  .card-glow {
+    @apply absolute inset-0 bg-gradient-to-r from-fuchsia-500/20 to-purple-500/20 rounded-xl blur-xl -z-10;
+  }
+  
+  .aurora {
+    @apply absolute inset-0 bg-gradient-to-r from-fuchsia-500/10 via-purple-500/10 to-blue-500/10 rounded-full blur-3xl animate-aurora;
+  }
+  
+  .stats {
+    @apply grid grid-cols-3 gap-8 text-center;
+  }
+  
+  .stats .num {
+    @apply text-4xl font-bold text-fuchsia-300 block;
+  }
+  
+  .stats small {
+    @apply text-slate-400 text-sm;
+  }
+  
+  .glow {
+    @apply animate-glow;
+  }
+} 
